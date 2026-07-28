@@ -45,7 +45,7 @@ Everything is stored locally in the browser using **Local Storage**, making the 
 - Local Storage API
 
 
-  ## 💡 Future Improvements
+## 💡 Future Improvements
 - User Authentication
 - Cloud Sync
 - Notes Module
